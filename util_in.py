@@ -9,8 +9,8 @@ from torch.autograd import Variable
 N_CLASSES = 527
 N_WORKERS = 6
 
-GAS_FEATURE_DIR = '../../data/audioset'
-DCASE_FEATURE_DIR = '../../data/dcase'
+GAS_FEATURE_DIR = 'data/audioset'
+DCASE_FEATURE_DIR = 'data/dcase'
 with open(os.path.join(GAS_FEATURE_DIR, 'normalizer.pkl'), 'rb') as f:
     mu, sigma = cPickle.load(f)
 

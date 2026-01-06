@@ -58,7 +58,7 @@ expid = 'embed%d-%dC%dP-kernel%s-%s-drop%.1f-%s-batch%d-ckpt%d-%s-lr%.0e-pat%d-f
     args.lr_factor,
     args.random_seed
 )
-WORKSPACE = os.path.join('../../workspace/audioset', expid)
+WORKSPACE = os.path.join('workspace/audioset', expid)
 MODEL_PATH = os.path.join(WORKSPACE, 'model')
 if not os.path.exists(MODEL_PATH): os.makedirs(MODEL_PATH)
 LOG_FILE = os.path.join(WORKSPACE, 'train.log')

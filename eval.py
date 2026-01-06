@@ -49,7 +49,7 @@ expid = 'TALNet' if args.TALNet else 'embed%d-%dC%dP-kernel%s-%s-drop%.1f-%s-bat
     args.lr_factor,
     args.random_seed
 )
-WORKSPACE = os.path.join('../../workspace/audioset', expid)
+WORKSPACE = os.path.join('workspace/audioset', expid)
 PRED_PATH = os.path.join(WORKSPACE, 'pred')
 if not os.path.exists(PRED_PATH): os.makedirs(PRED_PATH)
 EVAL_PATH = os.path.join(WORKSPACE, 'eval')
